@@ -1,4 +1,5 @@
 import { ReactNode } from 'react';
+import paperGlassMark from '../../assets/paper-glass-mark.svg';
 
 interface AuthLayoutProps {
   children: ReactNode;
@@ -12,6 +13,9 @@ export function AuthLayout({ children, title, subtitle }: AuthLayoutProps) {
       <div className="w-full max-w-md">
         <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-8">
           <div className="mb-8">
+            <div className="mb-4 flex justify-center">
+              <img src={paperGlassMark} alt="Paper/Glass logo" className="h-14 w-14 rounded-2xl shadow-sm" />
+            </div>
             <h1 className="mb-2">
               {title.startsWith('Sign in to') ? (
                 <div className="flex flex-col items-center text-center">

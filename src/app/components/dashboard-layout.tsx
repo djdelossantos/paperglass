@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { LayoutDashboard, Calendar, Users, Package, Settings, LogOut, Building2, DollarSign, Scissors, ChevronDown, ChevronRight, CreditCard, Shield, Bell, Palette, Check, Menu, X, User, CalendarClock, Clock, Gift, Heart, Receipt, Wallet } from 'lucide-react';
 import { BranchSelector } from './branch-selector';
 import { useBranch } from '../contexts/branch-context';
+import paperGlassMark from '../../assets/paper-glass-mark.svg';
 
 interface DashboardLayoutProps {
   children: ReactNode;
@@ -145,9 +146,10 @@ export function DashboardLayout({ children, userRole }: DashboardLayoutProps) {
                     className="w-8 h-8 object-contain flex-shrink-0"
                   />
                 ) : (
-                  <Building2 
-                    className="w-6 h-6 flex-shrink-0" 
-                    style={{ color: salonBranding.primaryColor }}
+                  <img
+                    src={paperGlassMark}
+                    alt="Paper/Glass logo"
+                    className="w-8 h-8 rounded-xl object-contain flex-shrink-0"
                   />
                 )}
                 <div className="text-left min-w-0">
@@ -168,9 +170,10 @@ export function DashboardLayout({ children, userRole }: DashboardLayoutProps) {
                   title={salonBranding.name}
                 />
               ) : (
-                <Building2 
-                  className="w-6 h-6" 
-                  style={{ color: salonBranding.primaryColor }}
+                <img
+                  src={paperGlassMark}
+                  alt="Paper/Glass logo"
+                  className="w-8 h-8 rounded-xl object-contain"
                   title={salonBranding.name}
                 />
               )}

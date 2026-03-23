@@ -1,6 +1,7 @@
 import { DashboardLayout } from './dashboard-layout';
 import { Upload, Palette, Type, Eye, Sparkles, Building2, Check } from 'lucide-react';
 import { useState } from 'react';
+import paperGlassMark from '../../assets/paper-glass-mark.svg';
 
 const presetThemes = [
   {
@@ -384,7 +385,7 @@ export function AppearanceSettings() {
                       {logoPreview ? (
                         <img src={logoPreview} alt="Logo" className="w-8 h-8 object-contain" />
                       ) : (
-                        <Building2 className="w-6 h-6" style={{ color: customColors.primary }} />
+                        <img src={paperGlassMark} alt="Paper/Glass logo" className="w-8 h-8 rounded-xl object-contain" />
                       )}
                       <div>
                         <div className="font-semibold text-gray-900 text-sm">Paper/Glass</div>
